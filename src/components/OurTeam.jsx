@@ -162,7 +162,7 @@ export default function OurTeam({ page, showSubtitle = false }) {
                 </div>
               </div>
             </div>
-            <div
+            {/* <div
               className="col-lg-6 col-xl-3 mb-5 wow fadeInUp"
               data-wow-delay="0.7s"
             >
@@ -189,7 +189,7 @@ export default function OurTeam({ page, showSubtitle = false }) {
                   </a>
                 </div>
               </div>
-            </div>
+            </div> */}
             <div
               className="col-lg-6 col-xl-3 mb-5 wow fadeInUp"
               data-wow-delay="0.7s"

@@ -31,7 +31,7 @@ export default function AkhilKrishanMaggu() {
                 Works</strong>, with over a decade of diverse experience in business
                 operations, financial restructuring, and legal compliance. As a
                 dual-qualified professional with expertise in finance and law,
-                AKHIL KRISHAN MMAGGU brings a unique blend of strategic insight and practical
+                AKHIL KRISHAN MAGGU brings a unique blend of strategic insight and practical
                 execution to every challenge.
               </p>
 
@@ -44,6 +44,15 @@ export default function AkhilKrishanMaggu() {
                 advisor for businesses navigating complex legal and financial
                 landscapes.
               </p>
+
+              <p>
+                <strong>Awards & Recognition</strong>
+              </p>
+              <ul>
+                <li>Awarded <strong>"Litigation Lawyer of the Year"</strong> by India Legal Awards, 2026.</li>
+                <li>Awarded <strong>"Rising Star in Law (Male)"</strong> by Bharat Nyaya Puraskar, 2025.</li>
+                <li>Awarded <strong>"Emerging Legal Falcon"</strong> at Lex Falcon Global Awards, Dubai, 2023.</li>
+              </ul>
 
               <p>
               AKHIL KRISHAN MAGGU believes in delivering tailored solutions that address
