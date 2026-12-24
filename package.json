@@ -9,29 +9,29 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/node": "^9.0.0",
-    "@astrojs/react": "^4.1.0",
-    "@astrojs/tailwind": "^5.1.4",
-    "@fortawesome/fontawesome-free": "^6.7.1",
+    "@astrojs/node": "^9.5.5",
+    "@astrojs/react": "^4.4.2",
+    "@astrojs/tailwind": "^5.1.5",
+    "@fortawesome/fontawesome-free": "^6.7.2",
     "@heroicons/react": "^2.2.0",
-    "@types/react": "^19.0.1",
-    "@types/react-dom": "^19.0.2",
-    "astro": "^5.0.5",
-    "axios": "^1.12.1",
-    "bootstrap": "^5.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "astro": "^5.18.2",
+    "axios": "^1.23.0",
+    "bootstrap": "^5.3.9",
     "quill": "^2.0.3",
     "quill-delta-to-html": "^0.12.1",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-hook-form": "^7.54.2",
-    "react-select": "^5.9.0",
-    "react-toastify": "^11.0.2",
-    "sass": "^1.83.0",
-    "slugify": "^1.6.6",
-    "string-strip-html": "^13.4.13",
-    "tailwindcss": "^3.4.17"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "react-select": "^5.10.2",
+    "react-toastify": "^11.2.0",
+    "sass": "^1.109.0",
+    "slugify": "^1.6.9",
+    "string-strip-html": "^13.7.8",
+    "tailwindcss": "^3.4.19"
   },
   "devDependencies": {
-    "@tailwindcss/forms": "^0.5.10"
+    "@tailwindcss/forms": "^0.5.11"
   }
 }
