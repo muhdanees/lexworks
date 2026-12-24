@@ -93,6 +93,7 @@ import "../../layouts/AdminBase.css";
 <script>
   import { API_URL } from "astro:env/client";
   import axios from "axios";
+  import { setAuthCookie } from "../../utils/auth";
   const loginForm = document.querySelector("#loginForm") as HTMLFormElement;
   function onSubmit(e: SubmitEvent) {
     e.preventDefault();
@@ -105,6 +106,7 @@ import "../../layouts/AdminBase.css";
           if (res.data.token) {
             localStorage.setItem("token", res.data.token);
             localStorage.setItem("user", JSON.stringify(res.data));
+            setAuthCookie(res.data.token);
             window.location.href = "/admin/dashboard";
           }
         })
