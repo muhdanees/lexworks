@@ -574,10 +574,20 @@ const { activeTab } = Astro.props;
     console.log("nextElement", nextElement);
     nextElement?.classList.toggle("hidden");
   });
+</script>
+
+<script>
+  import { clearAuthSession, isTokenValid } from "../../utils/auth";
+
+  const token = localStorage.getItem("token");
+  if (!isTokenValid(token)) {
+    clearAuthSession();
+    window.location.replace("/admin/login");
+  }
 
   const logoutButton = document.querySelector("#logoutButton");
-  logoutButton.addEventListener("click", () => {
-    localStorage.removeItem("token");
+  logoutButton?.addEventListener("click", () => {
+    clearAuthSession();
     window.location.href = "/";
   });
 </script>
